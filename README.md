@@ -8,6 +8,7 @@
 Machine Learning · Deep Learning · Generative AI · Agentic AI · Python
 
 [![Email](https://img.shields.io/badge/Email-shahinok1912%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:shahinok1912@gmail.com)
+[![Email](https://img.shields.io/badge/Email-shahin.aimlworks%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:shahin.aimlworks@gmail.com)
 
 </div>
 
